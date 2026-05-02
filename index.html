@@ -3,66 +3,217 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Natural Lab Course</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
-    <header>
-        <h1>Osama Tawfiq Hibeshi</h1>
-        <p>Security Engineer | DevSecOps | Web Pentester </p>
+    <div class="noise-overlay"></div>
+    <header class="site-header">
+        <div class="branding">
+            <span class="logo">NL</span>
+            <div>
+                <p class="brand-name">Natural Lab</p>
+                <p class="brand-subtitle">Online Bio Lab Course</p>
+            </div>
+        </div>
+        <nav class="site-nav">
+            <a href="#program">Program</a>
+            <a href="#curriculum">Curriculum</a>
+            <a href="#experience">Experience</a>
+            <a href="#instructors">Instructors</a>
+            <a href="#tuition">Tuition</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+        <a class="nav-cta" href="#apply">Apply Now</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span class="sr-only">Toggle navigation</span>
+        </button>
     </header>
 
-    <section class="aboutme">
-        <h2>About Me</h2>
-        <p>
-            A fiercely analytical and resilient self-learner,<br>
-            I push boundaries with relentless curiosity,<br>
-            mastering complexity and transforming my passions into precise, innovative solutions.
-        </p>
-    </section>
+    <nav id="mobile-nav" class="mobile-nav" hidden>
+        <a href="#program">Program</a>
+        <a href="#curriculum">Curriculum</a>
+        <a href="#experience">Experience</a>
+        <a href="#instructors">Instructors</a>
+        <a href="#tuition">Tuition</a>
+        <a href="#faq">FAQ</a>
+        <a class="apply" href="#apply">Apply Now</a>
+    </nav>
 
-    <section class="education">
-        <h2>Education</h2>
-        <p><strong>Bachelor's Degree in Cyber Security</strong>
-        <br> University of Jeddah | 2023 - 2027</p>
-    </section>
-
-    <section class="Project">
-        <h2>Projects</h2><br>
-        <div class="project1">
-
-            <h3>Project One</h3>
-            <img src="pics/project1.png" alt="Project 1">
-            <p>A simple and user-friendly application that encrypt/decrypt files using a key.</p>
-            
-        </div>
-
-        <div class="project2">
-
-            <h3>Project Two</h3>
-            <img src="pics/project2.png" alt="Project 2">
-            <p>An entire schema of a coffeshop using MySQL.</p>
-
-        </div>
-    </section>
-
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <nav>
-                <a href="https://www.linkedin.com/in/osama-hibeshi">LinkedIn </a> |
-                <a href="https://github.com/CI3ER"> GitHub </a> |
-                <a href="mailto:Osama.hibeshi@gmail.com">Gmail </a>
-            </nav>
-
+    <main>
+        <section class="hero" id="program">
+            <div class="hero-content">
+                <p class="hero-eyebrow">2025 Cohort · 12-week Online Immersive</p>
+                <h1>Become lab-ready with Natural Lab’s flagship course.</h1>
+                <p class="hero-subhead">
+                    An intensive remote program combining live experiments, scientific writing workshops, and one-on-one mentorship.
+                    Build a research portfolio and join a community of emerging scientists.
+                </p>
+                <div class="hero-actions">
+                    <a class="primary" href="#apply">Reserve Your Spot</a>
+                    <a class="secondary" href="#curriculum">See Curriculum</a>
+                </div>
+                <ul class="hero-stats">
+                    <li><span>12</span>weeks of guided labs</li>
+                    <li><span>6</span>mentor-led projects</li>
+                    <li><span>15+</span>live sessions</li>
+                </ul>
+            </div>
+            <div class="hero-card">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80" alt="Scientist working with lab equipment">
+                <div class="card-content">
+                    <h2>What you’ll make</h2>
+                    <p>From aseptic technique videos to publish-ready lab reports, each cohort graduates with a full research dossier.</p>
+                    <a href="#apply" class="text-link">Download syllabus →</a>
+                </div>
+            </div>
         </section>
-    
 
+        <section class="pillars" id="curriculum">
+            <h2>The Natural Lab curriculum</h2>
+            <p class="section-subhead">Each module combines live instruction, recorded walkthroughs, and lab kit practice so you can learn from anywhere.</p>
+            <div class="pillar-grid">
+                <article>
+                    <span class="module-tag">Module 01</span>
+                    <h3>Foundations &amp; Safety</h3>
+                    <p>Master sterile technique, pipetting, microscopy, and data logging while setting up a bench at home.</p>
+                </article>
+                <article>
+                    <span class="module-tag">Module 02</span>
+                    <h3>Molecular Techniques</h3>
+                    <p>Run gel electrophoresis, perform PCR, and analyze sequence data with guidance from Natural Lab instructors.</p>
+                </article>
+                <article>
+                    <span class="module-tag">Module 03</span>
+                    <h3>Experimental Design</h3>
+                    <p>Design original experiments, capture results in Notion lab books, and present findings during live critiques.</p>
+                </article>
+                <article>
+                    <span class="module-tag">Module 04</span>
+                    <h3>Career Studio</h3>
+                    <p>Translate your work into grad school statements, lab interviews, and an online portfolio of experiments.</p>
+                </article>
+            </div>
+        </section>
 
-    <footer>
-        <p>© 2025 Osama Hibeshi. All Rights Reserved.</p>
+        <section class="experience" id="experience">
+            <div class="experience-media">
+                <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1000&q=80" alt="Students attending a Natural Lab session virtually">
+            </div>
+            <div class="experience-copy">
+                <p class="eyebrow">Program experience</p>
+                <h2>Live labs, async build weeks, and community support.</h2>
+                <p>
+                    Cohorts meet twice a week for mentor-led sessions and office hours. During build weeks, you’ll ship experiments, document protocols, and get targeted feedback in private channels.
+                </p>
+                <ul>
+                    <li>Weekly industry guest lectures and lab tours.</li>
+                    <li>Dedicated mentor feedback on every deliverable.</li>
+                    <li>Community events with alumni and research partners.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="instructors" id="instructors">
+            <h2>Meet the instructors</h2>
+            <p class="section-subhead">Scientists and founders helping you navigate biotech labs, research roles, and advanced study.</p>
+            <div class="instructor-grid">
+                <article>
+                    <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=600&q=80" alt="Portrait of instructor Dr. Kim">
+                    <h3>Dr. Lena Kim</h3>
+                    <p>Lead bioengineer at Natural Lab. Former Genentech scientist focusing on cellular assays and automation.</p>
+                </article>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1524502397800-9f4c17c1c6b1?auto=format&fit=crop&w=600&q=80" alt="Portrait of instructor Alex Rivera">
+                    <h3>Alex Rivera</h3>
+                    <p>Biodesign founder and mentor. Guides students through experimental storytelling and design thinking.</p>
+                </article>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80" alt="Portrait of instructor Priya Das">
+                    <h3>Priya Das</h3>
+                    <p>Microbiology researcher at MIT Media Lab. Leads the applied research studio and writing workshops.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="tuition" id="tuition">
+            <div class="tuition-header">
+                <h2>Tuition &amp; scholarships</h2>
+                <p>Reserve your kit, software access, and full mentor support for the 2025 cohort.</p>
+            </div>
+            <div class="tuition-details">
+                <div class="price-card">
+                    <p class="price">$3,800</p>
+                    <p class="price-note">Flexible payment plans &amp; financing available.</p>
+                    <a class="primary" href="#apply">Apply for the cohort</a>
+                </div>
+                <ul class="tuition-list">
+                    <li>Starter lab kit shipped worldwide.</li>
+                    <li>Weekly mentor sessions &amp; asynchronous reviews.</li>
+                    <li>Alumni network access and career support.</li>
+                    <li>Scholarships for students from underrepresented groups.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="faq" id="faq">
+            <h2>Frequently asked questions</h2>
+            <div class="faq-grid">
+                <details open>
+                    <summary>Who is this course for?</summary>
+                    <p>Natural Lab is designed for curious builders: university students, career switchers, and research assistants who want real lab practice paired with mentorship.</p>
+                </details>
+                <details>
+                    <summary>How do the live sessions work?</summary>
+                    <p>We meet on Zoom twice per week. Each session mixes demos, peer reviews, and breakout coaching. All sessions are recorded and uploaded for replay.</p>
+                </details>
+                <details>
+                    <summary>Do I need previous lab experience?</summary>
+                    <p>No. We start with fundamentals and provide optional primers so you can refresh chemistry, biology, and data analysis skills.</p>
+                </details>
+                <details>
+                    <summary>Is there a certificate?</summary>
+                    <p>Yes. Graduates receive a Natural Lab certificate, a detailed instructor letter, and a GitBook with your portfolio and lab notes.</p>
+                </details>
+            </div>
+        </section>
+
+        <section class="cta" id="apply">
+            <div class="cta-inner">
+                <h2>Ready to design your next experiment?</h2>
+                <p>Applications are reviewed on a rolling basis. Seats are limited to keep cohorts intimate.</p>
+                <a class="primary" href="mailto:hello@naturallab.com">Start Your Application</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <p class="brand-name">Natural Lab</p>
+            <p class="footnote">© 2025 Natural Lab Collective. All rights reserved.</p>
+        </div>
+        <nav>
+            <a href="mailto:hello@naturallab.com">Email</a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+        </nav>
     </footer>
 
-    
+    <script>
+        const navToggle = document.querySelector('.nav-toggle');
+        const mobileNav = document.querySelector('#mobile-nav');
+
+        navToggle.addEventListener('click', () => {
+            const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+            navToggle.setAttribute('aria-expanded', String(!expanded));
+            mobileNav.hidden = expanded;
+        });
+    </script>
 </body>
 </html>
